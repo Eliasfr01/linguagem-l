@@ -1,8 +1,6 @@
 from typing import List
 
-from .modelos import (ADD, ASSIGN, DEC, GOTO, IF, INC, NOP, ZERO,
-                      ErroDeSintaxe, Instrucao, Linha, Programa,
-                      chave_variavel)
+from .modelos import (ADD, ASSIGN, DEC, GOTO, IF, INC, NOP, ZERO, ErroDeSintaxe, Instrucao, Linha, Programa, chave_variavel)
 
 class _Emissor:
     def __init__(self) -> None:
